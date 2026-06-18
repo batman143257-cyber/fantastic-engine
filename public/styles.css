@@ -1,0 +1,19 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Arial', sans-serif; background: linear-gradient(135deg, #667eea, #764ba2); min-height: 100vh; }
+.navbar { background: rgba(0, 0, 0, 0.9); color: white; padding: 20px; text-align: center; }
+.container { max-width: 1200px; margin: 30px auto; padding: 20px; }
+.chapter-card { background: white; padding: 20px; margin: 10px; border-radius: 10px; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+.chapter-card:hover { transform: translateY(-5px); }
+.video-container { background: white; padding: 30px; border-radius: 10px; margin: 20px 0; }
+button { padding: 12px 30px; background: #667eea; color: white; border: none; border-radius: 8px; cursor: pointer; margin: 10px 5px; font-weight: bold; }
+button:hover { background: #764ba2; }
+.quiz-question { background: white; padding: 20px; margin: 15px 0; border-radius: 10px; }
+.option { padding: 10px; margin: 5px 0; background: #f0f0f0; border: 2px solid #ddd; border-radius: 5px; cursor: pointer; }
+.option:hover { background: #e0e0e0; }
+.option.correct { background: #27ae60; color: white; }
+.option.wrong { background: #e74c3c; color: white; }
+.chat-box { background: white; padding: 20px; border-radius: 10px; margin: 20px 0; height: 300px; overflow-y: auto; }
+.message { padding: 10px; margin: 5px 0; border-radius: 5px; }
+.user-msg { background: #667eea; color: white; text-align: right; }
+.bot-msg { background: #e0e0e0; }
+.certificate { background: white; padding: 60px; margin: 20px 0; border: 5px solid #667eea; border-radius: 10px; text-align: center; }
